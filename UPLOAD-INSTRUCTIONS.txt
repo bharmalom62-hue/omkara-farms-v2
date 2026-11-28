@@ -1,0 +1,11 @@
+OMKARA FARMS V2.2 — GITHUB APK BUILD
+
+IMPORTANT: Upload the CONTENTS of this folder to the ROOT of your GitHub repository. Do not upload this outer folder as a nested folder.
+
+The repository root must show: .github/, app/, build.gradle, settings.gradle, gradle.properties.
+
+On Android file managers, hidden folders may be hidden. Enable “Show hidden files” and make sure .github/workflows/build-apk.yml is uploaded. This workflow runs on a push to main/master and can also be started manually from Actions.
+
+After committing, open GitHub → Actions → Build Omkara Farms APK. When the run succeeds, open the run and download the artifact named Omkara-Farms-v2.2-debug-apk.
+
+This is a debug APK for testing, not a Play Store release-signed APK.
